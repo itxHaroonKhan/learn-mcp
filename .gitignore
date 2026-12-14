@@ -12,8 +12,6 @@ coverage/
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
-.env
-.env.*
 !.env.example
 
 # OS and editor clutter
@@ -21,3 +19,4 @@ coverage/
 
 # Hyperdrive request with a database password (docs/cloudflare-cli-with-your-agent.md)
 hyperdrive.json
+config.bat
